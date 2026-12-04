@@ -1,0 +1,3 @@
+My name is Isatu.
+I am learning C programming.
+I am building Unix utilities.
